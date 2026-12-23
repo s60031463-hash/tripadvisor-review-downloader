@@ -1,0 +1,127 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>Review Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-glow"></div>
+
+  <header class="topbar">
+    <a class="logo" href="/">REVIEW<span>INTELLIGENCE</span></a>
+    <div class="status">
+      <span class="status-dot"></span>
+      API WORKSPACE
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="eyebrow">TRAVEL DATA EXPLORER / 01</div>
+
+      <h1>
+        Every review.<br>
+        <span>One workspace.</span>
+      </h1>
+
+      <p>
+        Discover restaurants, hotels and attractions.
+        Collect available Tripadvisor reviews and export
+        your data in seconds.
+      </p>
+
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search a restaurant, hotel or attraction..."
+          autocomplete="off"
+        >
+
+        <button id="searchButton">SEARCH ↗</button>
+      </div>
+
+      <div id="searchMessage" class="message"></div>
+      <div id="searchResults" class="search-results"></div>
+    </section>
+
+    <section id="workspace" class="workspace hidden">
+
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">SELECTED LOCATION / 02</div>
+          <h2 id="placeName">Selected place</h2>
+          <p id="placeAddress"></p>
+        </div>
+
+        <button id="collectButton" class="primary-button">
+          COLLECT REVIEWS ↗
+        </button>
+      </div>
+
+      <div class="stats">
+
+        <div class="stat-card">
+          <span>REVIEWS COLLECTED</span>
+          <strong id="reviewCount">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>AVERAGE RATING</span>
+          <strong id="averageRating">—</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>PAGES FETCHED</span>
+          <strong id="pageCount">0</strong>
+        </div>
+
+      </div>
+
+      <div id="collectionMessage" class="message"></div>
+
+      <div class="review-heading">
+        <div>
+          <div class="eyebrow">DATA OUTPUT / 03</div>
+          <h2>Review library</h2>
+        </div>
+
+        <div class="download-actions">
+          <button id="jsonButton" disabled>↓ JSON</button>
+          <button id="csvButton" disabled>↓ CSV</button>
+        </div>
+      </div>
+
+      <div id="reviewsList" class="reviews-list">
+
+        <div class="empty-state">
+          <div class="empty-icon">⌁</div>
+          <h3>No reviews loaded</h3>
+          <p>
+            Select a location and collect its available reviews.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer>
+      <span>REVIEW INTELLIGENCE</span>
+      <span>POWERED BY TRIPADVISOR TERRA API</span>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+```
